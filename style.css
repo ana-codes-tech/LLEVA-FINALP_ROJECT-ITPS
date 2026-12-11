@@ -2282,7 +2282,7 @@ header.navbar nav a:hover {
 /* MOBILE */
 @media (max-width: 768px) {
     header.navbar {
-        postition: fixed;
+        position: fixed;
         left: 50%;
         top: 12px;
         padding: 0;
