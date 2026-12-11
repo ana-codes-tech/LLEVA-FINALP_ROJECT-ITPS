@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Website: ITPS Final Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href ="style.css">
+</head>
+
+<script>
+    window.addEventListener("scroll", function () {
+        const navbar = document.querySelector(".navbar nav");
+
+        if (window.scrollY > 100) {
+            navbar.style.opacity = "0.1";
+        } else {
+            navbar.style.opacity = "1";
+        }
+    });
+
+    const navbar = document.querySelector(".navbar nav");
+
+    if (navbar) {
+        navbar.addEventListener("mouseenter", function () {
+            navbar.style.opacity = "1";
+        });
+
+        navbar.addEventListener("mouseleave", function () {
+            if (window.scrollY > 100) {
+                navbar.style.opacity = "0.15";
+            } else {
+                navbar.style.opacity = "1";
+            }
+        });
+
+    }
+
+</script>
+ 
+<body>
+    <header class="navbar">
+      
+    
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#interest">My Interests</a>
+            <a href="#journey">My Journey</a>
+            <a href="#future">My Future</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="home">
+        <div class="home-text">
+
+            <h1>Beyond What<br>Meets the<span> Eye</span></h1>
+            <p class="description">
+                My name is Ana Theresa Lleva. I am a simple and curious person who wants to experience more of what life has to offer. I aspire to live a happy life that is full of love and is 
+                worth remembering. 
+            </p>
+
+            <p>
+                Welcome and thank you for visiting my humble website!
+            </p>
+
+            <a href="#about" class="explore-btn">
+                Learn More About Me →
+            </a>
+        </div>
+
+        <div class="home-image">
+            <img src ="images/ana.png" alt="Portrait of Me">
+            <div class="image-caption"> <span>ANA LLEVA </span><span>BSIT 1A</span></div>
+
+        </div>
+
+
+
+    </section>
+
+    <section id="about" class="personal-info">
+        <p class="intro">GET TO KNOW ME</p>
+        <h2>A Little More <span>About Me</span></h2>
+        <p class="aboutme-description">
+            Greetings! I am a first year student at DLL taking up a Bachelor of Science in Information Technology. 
+            I have no formal background in IT and I am honestly not very familiar in this field but I am willing to
+            learn, grow and discover how my knowledge and skills can help me contribute to the society. 
+            
+            I chose this field because I believe that it is the most fitting career for me among the other choices
+            that I have and also because of the wide opportunities that it entails. 
+
+        </p>
+
+        <div class="info-container">
+            <div class="info-box">
+                <h3>Name</h3>
+                <p>Ana Theresa Lleva</p>
+            </div>
+            <div class ="info-box">
+                <h3>Age</h3>
+                <p>19 Years Old</p>
+            </div>
+            <div class ="info-box">
+                <h3>MBTI</h3>
+                <p>INFJ</p>
+            </div>
+            <div class ="info-box">
+                <h3>Course & Section</h3>
+                <p>BSIT 1A</p>
+            </div>
+            <div class ="info-box">
+                <h3>Home Town</h3>
+                <p>Sariaya</p>
+            </div>
+
+            <div class ="info-box">
+                <h3>Zodiac Sign</h3>
+                <p>Scorpio</p>
+            </div>
+        </div>
+
+    </section>
+    <section id="interest" class="about-section">
+        <div class="about-heading">
+            <p class="intro">A CLOSER LOOK</p>
+            <h2>My Hobbies &<span> Interests.</span></h2>
+            <p>A collection of what I enjoy, activities I would love to do and things that makes me feel alive.</p>
+        </div>
+        <div class="interest-categories">
+            <button class="about-card" data-target="music">
+                <span>01</span>
+                <h3>Music Taste</h3>
+                <p>The songs I enjoy in different mood.</p>
+                <small>Discover More ↗</small>
+            </button>
+
+            <button class="about-card" data-target="movies">
+                <span>02</span>
+                <h3>Favorite Films</h3>
+                <p>Things I like to watch.</p>
+                <small>Discover More ↗</small>
+            </button>
+
+            <button class="about-card" data-target="enjoyment">
+                <span>03</span>
+                <h3>Activities I Enjoy</h3>
+                <p>Activities I do when bored.</p>
+                <small>Discover More ↗</small>
+            </button>
+
+            <button class="about-card" data-target="bucket">
+                <span>04</span>
+                <h3>Bucket List</h3>
+                <p>Things I want to do before I die.</p>
+                <small>Discover More ↗</small>
+            </button>
+        </div>
+
+
+<div class="about-content">
+
+    <div class="about-panel" id="music">
+        <h3>Favorite Music</h3>
+        <div class="interest-slide">
+            <img src="images/yoasobi.png" alt="Japanese Music">
+            <h4>Music by YOASOBI</h4>
+            <p>These past few days I have YOASOBI playlist on repeat and I 
+                particularly like Yoru ni Kakeru (Racing Into the Night).</p>
+        </div>
+        <div class="interest-slide">
+            <img src="images/taylor.png" alt="Taylor Swift">
+            <h4>Music by Taylor Swift</h4>
+            <p>I really like listening to Taylor Swift and I love most of her songs.</p>
+        </div>
+            <div class="interest-slide">
+            <img src="images/olivia.png" alt="Olivia Rodrigo">
+            <h4>Music by Olivia Rodrigo</h4>
+            <p>I'm a new fan of Olivia Rodrigo and her song "The Cure" really caught my attention. It is a heart-wrenching song
+                with a deep message that I can somehow relate to.
+            </p>
+        </div>
+    </div>
+
+    <div class="about-panel" id="movies">
+        <h3>Favorite Movies/Series</h3>
+        <div class="interest-slide">
+            <img src="images/harry.png" alt="Harry Potter">
+            <h4>Harry Potter</h4>
+            <p>Harry Potter is one of the movies that I really love especially when I was younger. It is magical
+                and the cast are all magnificent. I particularly love the second movie which is entitled "Harry Potter and the Chamber of Secrets."
+            </p>
+        </div>
+        <div class="interest-slide">
+            <img src="images/aot.png" alt="Favorite anime: AOT">
+            <h4>Attack on Titan</h4>
+            <p>One of the best anime with the most insane and unexpectable plot twist that I ever encountered.</p>
+        </div>
+        <div class="interest-slide">
+            <img src="images/dots.png" alt="Favorite Korean Drama">
+            <h4>Descendants of the Sun</h4>
+            <p>The first Kdrama that I really loved and made me interested to watch more Kdramas.</p>
+        </div>
+    </div>
+
+    <div class="about-panel" id="enjoyment">
+        <h3>Activities I Enjoy</h3>
+        <div class="interest-slide">
+            <img src="images/reading.png" alt="Reading">
+            <h4>Reading</h4>
+            <p>I enjoy reading manga, manhwa, and other e-stories during my free time.</p>
+        </div>
+        <div class="interest-slide">
+            <img src="images/val.png" alt="Gaming">
+            <h4>Gaming</h4>
+            <p>I enjoy playing different online game such as ML, CODM, and Roblox. My last most played game
+                is Valorant where I met a lot of fun and good friends. </p>
+        </div>
+        <div class="interest-slide">
+            <img src="images/ftrip.png" alt="Field Trip">
+            <h4>Exploring & Travelling</h4>
+            <p>I enjoy appreciating nature, exploring different places and discovering new things.
+            </p>
+        </div>
+    </div>
+
+    <div class="about-panel" id="bucket">
+        <h3>I want to discover more of life.</h3>
+        <div class="interest-slide">
+            <img src="images/bjump.png" alt="Activity I want to experience">
+            <h4>Aerial Adventures</h4>
+            <p>I would love to experience activities like bungee jumping and sky diving.</p>
+        </div>
+        <div class="interest-slide">
+            <img src="images/wateract.png" alt="Activity I want to experience">
+            <h4>Water Activities</h4>
+            <p>I would love to one day try every fun water activities as I really like them. It looks so much fun and I bet it would be a wonderful experience.</p>
+        </div>
+    </div>
+
+</div>
+
+
+    <div class="interest-modal" id="interestModal">
+        <div class="interest-modal-box">
+            <button class="close-interest" id="closeInterest">&times;</button>
+
+            <div class="interest-modal-content" id="interestModalBody"></div>
+
+            <div class="interest-navigation">
+                <button id="previousInterest">Previous</button>
+                <span id="interestCounter">1 / 1</span>
+                <button id="nextInterest">Next</button>
+            </div>
+        </div>
+    </div>
+
+    </section>
+
+
+    <section id="journey" class="my-journey">
+        <section class="memories-section" id="memories">
+
+            <div class="memories-heading">
+                <p class="intro">MOMENTS WITH GREAT IMPACT</p>
+                <h2>Unforgettable <span>Memories.</span></h2>
+                <p>
+                    Two of my most unforgettable memories this year.
+                </p>
+            </div>
+
+            <div class="memories-container">
+
+
+                <div class="memory-card">
+                    <div class="memory-image">
+                        <img src="images/inom.png" alt="A memorable personal experience">
+                        <span class="memory-number">01</span>
+                    </div>
+
+                    <div class="memory-content">
+                        <p class="memory-label">A FIRST EXPERIENCE</p>
+                        <h3>My First Time Drinking Alcohol</h3>
+
+                        <p>
+                            One experience I will never forget this year was the first time I tried drinking alcohol at a classmate's house.
+                            Before college, I never really imagined myself to be in this kind of situation, to be drinking with classmates after class.
+                            I just tagged along because they were persistent in inviting me and I was also curious to what it is like to drink liquor with
+                            friends. It is unforgetable because it was my first and I discovered a fun and thrilling emotion that I never felt before. 
+                            Aside from drinking, I also got to experience riding a motorcycle for the first time making me feel a sense of freedom.
+                            Although I am not really a fan of drinking alcohol, this memory will remain unforgettable becuase it led to more get-togethers with 
+                            my classmates that helped me build friendships.
+
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="memory-card reverse">
+                    <div class="memory-image">
+                        <img src="images/officer.png" alt="A memorable class officer moment">
+                        <span class="memory-number">02</span>
+                    </div>
+
+                    <div class="memory-content">
+                        <p class="memory-label">A NEW RESPONSIBILITY</p>
+                        <h3>The Start of My Busy Life</h3>
+
+                        <p>
+                            Being appointed as the Class Secretary was not on my bingo card for this school year. I actually planned to remain
+                            isolated from people and just focus on studying however being a class officer forced me to go out of my comfort
+                            zone and connect with my classmates. It is unforgettable because it is the first time that I was not allowed
+                            to reject the position and it is one of the reason why my quiet life became active.
+                            It caused both happiness and distress and it certainly marked a new chapter in my life; a chapter where I have to take initiatives 
+                            and lead when necessary.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        
+    
+            
+        <section class="journey-subsection" id="achievements">
+            <div class="section-heading journey-heading">
+                <span class="section-label">MY TAKEAWAYS</span>
+                <h2>My Achivements</h2>
+                <p>
+                    Proof of life, hardwork and progress. 
+                </p>
+            </div>
+
+            <div class="achievements-container">
+                
+                <div class="achievement-card">
+                    <span class="achievement-number">01</span>
+                    <h3>Personal</h3>
+                
+                    <ul>
+                        <li>I lived independently for a month in Manila without my parents.</li>
+                        <li>I went on a field trip to Manila only with my friends with no adults.</li>
+                        <li>I am starting to build more self-confidence.</li>
+                        <li>I am starting to forgive, move on and be better.</li>
+                        <li>I am starting to love my life, live for myself and be better than yesterday.</li>
+                        <li>I am starting to view life more positively.</li>
+                        <li>I am slowly unlearning negative things, relearning what matters and learning more of what can help me grow.</li>
+                    </ul>
+                </div>
+
+                <div class="achievement-card">
+                    <span class="achievement-number">02</span>
+                    <h3>Academic</h3>
+                
+                    <ul>
+                        <li>I graduated Elementary with Honors.</li>
+                        <li>I graduated Junior High School with Honors and with Conduct Award.</li>
+                        <li>2024 1st place group research life science category STEM Fair 2024.</li>
+                        <li>2024 Verbal Ability National Competition Distinction Awardee.</li>
+                        <li>I graduated Senior High School with High Honors.</li>
+                    </ul>
+                </div>
+
+                <div class="achievement-card">
+                    <span class="achievement-number">03</span>
+                    <h3>Sports</h3>
+
+                    <ul>
+                        <li>2018 - Chess Girls Municipal Meet Silver Medalist.</li>
+                        <li>2024 - STEM Fair Group Krypto Silver Medalist.</li>
+                        <li>2024 - QNHS Chess Girls Intrams Silver Medalist.</li>
+                        <li>2024 - Chess Girls Municipal Meet Bronze Medalist.</li>
+                        <li>2025 - STEM Fair E-Games CODM Champion.</li>                     
+                        <li>2026 - DLL BSIT Sportsfest Chess Girls Gold Medalist.</li>
+                    </ul>
+                
+                </div>
+            </div>
+
+            
+        </section>
+
+        <section class="journey-subsection" id="skills">
+            <div class="section-heading journey-heading">
+                <span class="section-label">DEVELOPMENTS</span>
+                <h2>Skills & Talents</h2>
+                <p>
+                    The skills I have developed and the abilities I continue to improve. 
+                </p>
+            </div> 
+
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Computer Related Skills</h3>
+                    <p class="skill-description">Technical knowledge and digital skills I am currently developing.</p>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fa-brands fa-python"></i> Python Language</span>
+                            <span>30%</span>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 30%;"></div>
+                        </div>
+                    </div>
+                
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fa-brands fa-html5"></i> HTML</span>
+                            <span>20%</span>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 20%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fa-brands fa-css3-alt"></i> CSS</span>
+                            <span>20%</span>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 20%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span><i class="fa-brands fa-js"></i> JavaSrcipt</span>
+                            <span>8%</span>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 8%;"></div>
+                        </div>
+                    </div>
+                </div>
+                    <div class="skill-category">
+                        <h3>Personal Skills & Interest</h3>
+                        <p class="skill-description">Abilities I developed through experience and practice.</p>
+                    
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-chess"></i> Chess</span>
+                                <span>65%</span>
+                            </div>
+
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-keyboard"></i> Typing Speed</span>
+                                <span>75%</span>
+                            </div>
+
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-microphone"></i> Public Speaking</span>
+                                <span>40%</span>
+                            </div>
+
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 40%"></div>
+                            </div>
+
+                        </div>
+                    
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-pen"></i> Writing</span>
+                                <span>60%</span>
+                            </div>
+
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+
+                        </div>             
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+
+
+<section id="gallery" class="journey-subsection">
+
+    <div class="section-heading journey-heading">
+        <p class="intro gallery-intro">MEMORIES THAT I TREASURE</p>
+
+        <h2>Photo Gallery</h2>
+        <p>A collection of moments, people and places that are worth keeping.</p>
+        <p class="note">Tap a card to view more photos.</p>
+    </div>
+
+
+
+
+    <div class="gallery-cards">
+
+        <button type="button" class="gallery-card" data-target="familyGallery">
+            <img src="images/11.png" alt="My Family">
+            <span>01</span>
+            <h3>Family</h3>
+            <p>The people behind my everything.</p>
+        </button>
+
+        <button type="button" class="gallery-card" data-target="elementaryGallery">
+            <img src="images/elem1.png" alt="Elementary memories">
+            <span>02</span>
+            <h3>Elementary</h3>
+            <p>Where my educational journey began.</p>
+        </button>
+
+        <button type="button" class="gallery-card" data-target="juniorGallery">
+            <img src="images/jh.png" alt="Junior High School memories">
+            <span>03</span>
+            <h3>Junior High School</h3>
+            <p>Post-pandemic memories.</p>
+        </button>
+
+        <button type="button" class="gallery-card" data-target="seniorGallery">
+            <img src="images/sh.png" alt="Senior High School memories">
+            <span>04</span>
+            <h3>Senior High School</h3>
+            <p>A chapter full of growth and new experiences.</p>
+        </button>
+
+        <button type="button" class="gallery-card" data-target="collegeGallery">
+            <img src="images/col3.png" alt="College memories">
+            <span>05</span>
+            <h3>College So Far</h3>
+            <p>New chapter: Start of a heavier responsibility.</p>
+        </button>
+
+         <button type="button" class="gallery-card" data-target="adventuresGallery">
+            <img src="images/adven1.png" alt="Adventures">
+            <span>06</span>
+            <h3>Adventures</h3>
+            <p>Memorable trips, new discovery and fun experiences.</p>
+        </button>
+
+    </div>
+
+
+
+    <div class="gallery-sources">
+
+
+        <div class="gallery-source" id="familyGallery">
+
+            <p class="gallery-subtitle">THE PEOPLE BEHIND MY EVERYTHING</p>
+
+            <h3>My Family</h3>
+
+            <p class="gallery-description">
+                The people who have been part of my story from the beginning.
+                Our family has grown through the years, but the memories remain.
+            </p>
+
+            <div class="gallery-photo-grid">
+
+                <div class="gallery-photo">
+                    <img src="images/sixx.png" alt="Family of Six">
+
+                    <h4>We started as a family of six.</h4>
+
+                    <p>
+                        Before my siblings got married, our parents had four
+                        children. As our family grew through marriage,
+                        we became a family of eleven.
+                    </p>
+                </div>
+
+
+                <div class="gallery-photo">
+                    <img src="images/11.png" alt="Family of Eleven">
+
+                    <h4>We are now a family of eleven.</h4>
+
+                    <p>
+                        After years of not having a complete family picture,
+                        everyone's schedule finally aligned and a complete
+                        family picture was finally taken in the year 2025.
+                    </p>
+                </div>
+
+
+                <div class="gallery-photo">
+                    <img src="images/fam.png.png" alt="Me, Mama and Kuya">
+
+                    <h4>The Two People Closest to My Heart</h4>
+
+                    <p>
+                        My Mama, who did everything for us, and my Kuya,
+                        who may act immature sometimes but acts like my
+                        father whenever I need him.
+                    </p>
+                </div>
+
+
+                <div class="gallery-photo">
+                    <img src="images/famswin.png" alt="Recent Family Outing">
+
+                    <h4>Family Outing 2026</h4>
+
+                    <p>
+                        After the pandemic, this was the first family outing
+                        where all of my siblings and their children were present.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-source adventure-gallery" id="adventuresGallery">
+            
+            
+            <p class="gallery-subtitle">FUN EXPERIENCES</p>
+
+            <h3>Adventures</h3>
+
+            <p class="gallery-description">
+                Some of my most memorable travel.
+            </p>
+
+            <div class="gallery-photo-grid adventure-photo-grid">
+                <div class="gallery-photo">
+                    <img src="images/adven1.png" alt="Lucban">
+                    <p>First time at Kamay ni Jesus in Lucban.</p>
+                </div>
+
+                <div class="gallery-photo">
+                    <img src="images/adven2.png" alt="Field Trip">
+                    <p>My first field trip to Manila.</p>
+                </div>
+
+                <div class="gallery-photo">
+                    <img src="images/adven3.png" alt="Boat Ride at MW">
+                    <p>First visit at Mother's Wonderland. First small boat ride </p>
+                </div>
+                 
+            </div>
+        </div>
+
+
+
+    
+
+        <div class="gallery-source" id="elementaryGallery">
+
+            <p class="gallery-subtitle">A GLIMPSE OF MY CHILDHOOD</p>
+
+            <h3>Elementary Days at SECMES</h3>
+
+            <p class="gallery-description">
+                With the people I grew up with for almost six years. The second family of the young me.
+                
+            </p>
+
+            <div class="gallery-photo-grid">
+
+                <div class="gallery-photo">
+                    <img src="images/elem1.png" alt="Elementary friends">
+                    <p>People who made my childhood days fun and active.</p>
+                </div>
+
+                <div class="gallery-photo">
+                    <img src="images/elem2.png" alt="Elementary memories">
+                    <p>My friends, with whom I shared many first experiences.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="gallery-source" id="juniorGallery">
+
+            <p class="gallery-subtitle">GROWING AND DISCOVERING</p>
+
+            <h3>Junior High School at QNHS</h3>
+
+            <p class="gallery-description">
+                I took up the Basic Education Program (BEP). 
+                Another group of people whom I shared many experiences with for two years. 
+            </p>
+
+            <div class="gallery-photo-grid">
+
+                <div class="gallery-photo">
+                    <img src="images/jh.png" alt="Junior High School friends">
+                    <p>My Guijo Family</p>
+                </div>
+
+                <div class="gallery-photo">
+                    <img src="images/jh_prom.png.png" alt="Junior High School prom">
+                    <p>
+                        I met these group of girls that made my JHS journey fun and bearable. 
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="gallery-source" id="seniorGallery">
+
+            <p class="gallery-subtitle">A CHAPTER OF NEW EXPERIENCES</p>
+
+            <h3>Senior High School at QNHS</h3>
+
+            <p class="gallery-description">
+                I took up the Science, Technology, Engineering and Mathematics
+                (STEM) Strand. 
+            </p>
+
+            <div class="gallery-photo-grid">
+
+                <div class="gallery-photo">
+                    <img src="images/sh.png" alt="STEM classmates">
+                    <p>My STEM B Family</p>
+                </div>
+
+                <div class="gallery-photo">
+                    <img src="images/sh_res.png" alt="Research group">
+                    <p>This was the chapter of my life where I met
+                    many intelligent people who inspired me to become better
+                    academically.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <div class="gallery-source" id="collegeGallery">
+
+            <p class="gallery-subtitle">A NEW CHAPTER</p>
+
+            <h3>My Experiences as a Freshman in College</h3>
+
+            <p class="gallery-description">
+                My first year in college; a mixture of happiness and distress.
+            </p>
+
+            <div class="gallery-photo-grid">
+
+                <div class="gallery-photo">
+                    <img src="images/col3.png" alt="Acceptance party">
+
+                    <p>
+                        New Beginning: We had an acceptance party.
+                        I never thought I would experience bathing in different sauces while
+                        blind folded
+                        but I was surprised to find myself
+                        smiling on that day.
+                    </p>
+                </div>
+
+
+                <div class="gallery-photo">
+                    <img src="images/col4.png" alt="Swimming with friends">
+
+                    <p>
+                        After the acceptance party, we agreed to a
+                        spontaneous swimming trip. I was glad I went
+                        because I had fun and bonded with my classmates.
+                    </p>
+                </div>
+
+
+                <div class="gallery-photo">
+                    <img src="images/col2.png" alt="At Dhan's house">
+
+                    <p>
+                        My friends and I frequently eat together and
+                        hang out at Dhan's house. I am happy to be
+                        comfortable with these people and welcomed
+                        at their house.
+                    </p>
+                </div>
+
+
+                <div class="gallery-photo">
+                    <img src="images/col1.png" alt="Foundation Day">
+
+                    <p>
+                        During Foundation Day, I had a lot of fun
+                        with my friends. We did different activities
+                        together and went to SM.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div class="gallery-modal" id="galleryModal">
+
+    <div class="gallery-modal-content">
+
+        <button type="button" class="gallery-close" id="closeGallery">
+            &times;
+        </button>
+
+        <div id="galleryModalBody"></div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+
+    <section id="future" class="plans-section">
+        <div class="plans-heading">
+            <p class="plans-subtitle">LOOKING AHEAD</p>
+            <h2>My Plans and Aspirations</h2>
+
+            <p class="plans-intro">
+                I am curious to a lot of things, I want to discover more 
+                about life, accomplish more things and turn my dreams into reality. 
+            </p>
+        </div>
+
+        <div class="plans-container">
+            <div class="plan-card">
+                <span class="plan-number">01</span>
+                <h3>Short-Term Goals</h3>
+                <p>• <strong>Improve my programming skills,</strong> particularly in Python. 
+                    By practicing regularly and by putting my knowledge into test; by building programs.</p>
+                
+                <p>• <strong>Survive my journey</strong> as a BSIT student by attending classes and doing tasks diligently. 
+                    By practicing regularly and by putting my knowledge into test; by building programs.</p>
+                
+                <p>• <strong>Learn Web Dev fundamentals</strong> by completing the course in FreeCodeCamp or W3School.</p>
+                <p>• <strong>Be better than yesterday</strong> by reflecting on past actions and continuously working on personal growth.</p>
+                
+  
+  
+            </div>
+
+            <div class="plan-card">
+                <span class="plan-number">02</span>
+                <h3>Long-Term Goals</h3>
+                <p>• <strong>Become a successful IT professional </strong> with a well establish credentials.</p>
+                <p>• <strong>Achieve stability</strong> be financially independent with a stable and fulfilling career.</p>
+                <p>• <strong>Become the best version of myself</strong> by overcoming my traumas, devoloping a strong mindset and good character.</p>
+                <p>• <strong>Become a strong, capable and reliable person </strong> that can help the people in need.</p>
+            </div>
+        </div>
+
+        <div class="plans-container">
+            <div class="plan-card">
+                <span class="plan-number">03</span>
+                <h3>My Dream Career</h3>
+                <p>
+                    I aspire to build a successful and fulfilling career as a Web Developer. I
+                    want to create purposeful websites that aims to serve people by solving
+                    different problems that can help make their lives easier.
+                </p>
+            </div>
+
+            <div class="plan-card">
+                <span class="plan-number">04</span>
+                <h3>Me Five Years from Now</h3>
+                <p>
+                   Five years from now, I see myself as a renowned IT professional working in the field of Web Development.
+                   I hope to have the necessary skills, experiences and credentials that helped me build a stable career. 
+                   I hope that my life in the future is a life where I can experience all the good things I did not get
+                   to experience as a child due to many limitations. Beyond professional sucess, I also wish that I became
+                   a more responsible person that make good decisions with less regrets in life. Above all, I wish that I finally 
+                   get to love life more, have more fun, be free and live a happy, contented and peaceful life.  
+                </p>
+            </div>
+        </div>
+
+        <div class="plans-container">
+            <div class="plan-card">
+                <span class="plan-number">05</span>
+                <h3>Plans to Achieve My Dreams</h3>
+                <h4>Plans for my dream career.</h4>
+                <p>
+                   1. To reach a fulfilling and successful career, I will commit to continuous learning, adapt to different changes 
+                   in life and in the information technology field through consistent exploration and practice.
+                </p>
+                <p>
+                   2. Study diligently while thinking of its impact on my future. By being mindful that my actions today
+                   can shape my future I would be more careful and dedicated in doing my best in every situation. 
+                </p>
+                
+                <p>
+                   3. Have a clear sight on my goal and stay determined. Remaining patient, consistent and hopeful even 
+                   when faced with challenges. 
+                </p>
+                <p>
+                    4. Focus on own growth while helping other people in the process. Do not forget that we must remain kind 
+                    to others as we move forward. 
+                </p>
+                   
+  
+            </div>
+
+            <div class="plan-card">
+                <span class="plan-number">06</span>
+                <h3>Plans to Achive my Dreams</h3>
+                <h4>Plans for my dream personal growth.</h4>
+
+                <p>
+                   1. Help myself to be better by discovering and trying different methods that can help me grow including 
+                   taking psychological consultation learning to love and put myself first above all else. I used to be a people
+                   pleaser who always think about what others may think about me so I plan to change that and be my own person.
+                </p>
+
+                <p>
+                   2. Learn to let go of the things that are out of control and focus on the things that can be improved. 
+                   I will try my best to be optimistic and view life on the brighter side. 
+                </p>
+            
+                <p>
+                   3. If possible eliminate the things that cause stress, discover more things to love and continue to find meaning in life. 
+                </p>
+
+                <p>
+                    4. Dedicate time and effort to nourish not just my body but also my mind and soul. By strengthening my connection with
+                   the Lord, studying with purpose and building a healthy lifestyle.
+                </p>
+                   
+     
+  
+            </div>
+        </div>
+
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="connect-section">
+            <h2>Connect with Me</h2>
+            <p>Thank you for visiting my Website! 
+            </p>
+            <p>
+                Links to my socials. 
+            </p>
+            <div class ="contact-links">
+                <a href="https://www.facebook.com/share/1BeAdqxpbY/" target="_blank" rel="noopener noreferrer">📘 Facebook<span>↗</span></a>
+                <a href="https://www.instagram.com/vanee_lllaa/" target="_blank" rel="noopener noreferrer">📸 Instagram <span>↗</span></a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=anatheresallleva@gmail.com" target="_blank" rel="noopener noreferrer">✉️ Email <span>↗</span></a>    
+            </div>
+        </div>
+
+        <div class="contact-form-container">
+          
+            <h3>Send Me a Message</h3>
+            <p class="contact-form-description">
+                Do you have anything you would like to say? Feel free to send me a message.
+            </p>
+
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="visitorName">Your Name</label>
+                    <input 
+                        type="text"
+                        id="visitorName"
+                        placeholder="Enter your name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="visitorName">Your Email</label>
+                    <input 
+                        type="email"
+                        id="visitorEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="visitorMessage">Your Message</label>
+                    <textarea
+                        
+                        id="visitorMessage"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <audio id="bgMusic" loop>
+        <source src="bgmusic.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicToggle" class="music-button">
+        🎵 Play Music
+    </button>
+    
+    <script src="script.js"></script>
+</body>
+</html>
