@@ -2282,19 +2282,47 @@ header.navbar nav a:hover {
 /* MOBILE */
 @media (max-width: 768px) {
     header.navbar {
-        top: 10px;
-        padding: 0 10px;
+        postition: fixed;
+        left: 50%;
+        top: 12px;
+        padding: 0;
+        right: auto;
+        transform: translateX(-50%);
+
+        width: calc(100% - 24px);
+        padding: 0;
+        margin: 0;
+
+        display: flex;
+        justify-content: center;
+        z-index: 1000;
     }
 
-    header.navbar nav {
-        flex-wrap: wrap;
-        gap: 12px 18px;
-        padding: 13px 18px;
-        max-width: 100%;
+   header.navbar nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+
+        width: 100%;
+        box-sizing: border-box;
+
+        gap: 20px;
+        padding: 15px 20px;
+
+        border-radius: 35px;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
+    }
+
+    header.navbar nav::-webkit-scrollbar {
+        display: none;
     }
 
     header.navbar nav a {
-        font-size: 11px;
+        flex: 0 0 auto;
+        font-size: 12px;
     }
 }
 
